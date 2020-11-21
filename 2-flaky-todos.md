@@ -1,6 +1,6 @@
 > 💁‍♂️ Please make sure that you have started the Backend and the Client to check the impact of your changes.
 
-## Map API todos correctly
+## 1. Map API `todos` correctly
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `query()`, use the map-Operator to convert the todo coming from the API
@@ -14,7 +14,7 @@
 map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) // yields Todo for client
 ```
 
-## Optimize requests
+## 2. Optimize requests
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, apply the right operator to share the stream among multiple subscribers.
@@ -27,7 +27,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 _Share stream among multiple subscribers_
 
-## Fetch todos frequently
+## 3. Fetch todos frequently
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, set up an interval that fetches todos every 5 seconds.
@@ -39,7 +39,7 @@ _Share stream among multiple subscribers_
 - switch from the interval to the stream loading todos
 - https://rxmarbles.com/
 
-## Retry fetching todos
+## 4. Retry fetching todos
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, introduce a retry-mechanism that repeats loading todos if an error occurs.
@@ -48,7 +48,7 @@ _Share stream among multiple subscribers_
 
 - possible operators: `retry`
 
-## Retry fetching todos with delay
+## 5. Retry fetching todos with delay
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently()`, introduce a retry-mechanism that waits two seconds before the todos get loaded again
@@ -57,7 +57,7 @@ _Share stream among multiple subscribers_
 
 - possible operators: `delay` ,`retryWhen`
 
-## Control display of new todos (Handle Back pressure)
+## 6. Control display of new todos (Handle Back pressure)
 
 - Currently, todos get updated automatically. The problem is that the user might not have finished reading and gets confused by an unexpected update.
 - That's why the user should be in charge to update the view by pressing a button
@@ -87,7 +87,7 @@ this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
 
 ```
 
-## Allow reloading when updates are available
+## 7. Allow reloading when updates are available
 
 - Currently the button is displayed all the time
 - The user can press it no matter if there are new todos loaded.
@@ -105,7 +105,7 @@ this.hide$ = // false if update$$ emits
 this.showReload$ = // merge show$ & hide$
 ```
 
-## Configure polling interval
+## 8. Configure polling interval
 
 - Open `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
@@ -115,13 +115,13 @@ this.showReload$ = // merge show$ & hide$
 
 - possible operators: `switchMap`
 
-## Toggle polling
+## 9. Toggle polling
 
 - Open `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently`, consume the settings stream from `todo-settings.service.ts` and use the incoming value of `pollingInterval` loading todos
 - Open your app & enable/disable polling. Notice, that loading the stops/starts right after applying the change.
 
-## Check settings changes
+## 10. Check settings changes
 
 - Open `apps/client/src/app/todos/todo.service.ts`
 - In `loadFrequently`, only restart the polling, when a value in the settings actually changed
