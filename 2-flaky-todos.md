@@ -1,3 +1,25 @@
+# Contents 
+
+- [1. Map API `todos` correctly](#1-map-api--todos--correctly)
+  * [Hint](#hint)
+- [2. Optimize requests](#2-optimize-requests)
+  * [Hint](#hint-1)
+- [3. Fetch todos frequently](#3-fetch-todos-frequently)
+  * [Hint](#hint-2)
+- [4. Retry fetching todos](#4-retry-fetching-todos)
+  * [Hint](#hint-3)
+- [5. Retry fetching todos with delay](#5-retry-fetching-todos-with-delay)
+  * [Hint](#hint-4)
+- [6. Control display of new todos (Handle Back pressure)](#6-control-display-of-new-todos--handle-back-pressure-)
+  * [Hint](#hint-5)
+- [7. Allow reloading when updates are available](#7-allow-reloading-when-updates-are-available)
+  * [Hint](#hint-6)
+- [8. Configure polling interval](#8-configure-polling-interval)
+  * [Hint](#hint-7)
+- [9. Toggle polling](#9-toggle-polling)
+- [10. Check settings changes](#10-check-settings-changes)
+  * [Steps to reproduce](#steps-to-reproduce)
+
 > 💁‍♂️ Please make sure that you have started the Backend and the Client to check the impact of your changes.
 
 ## 1. Map API `todos` correctly
