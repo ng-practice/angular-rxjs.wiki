@@ -36,10 +36,6 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 - possible operators: `share`, `shareReplay`
 
-![share subscription](./assets/multicast.png)
-
-_Share stream among multiple subscribers_
-
 ## 3. Fetch todos frequently
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
