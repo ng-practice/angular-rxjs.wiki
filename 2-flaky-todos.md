@@ -69,7 +69,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ```js
 // ...
-retryWhen(() => timer(1000);
+retryWhen(errors => errors.pipe(delay(/* ... your delay in ms ... */));
 ```
 
 ## 6. Control display of new todos (Handle Back pressure)
