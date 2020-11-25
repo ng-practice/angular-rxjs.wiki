@@ -92,7 +92,7 @@ this.todosInitial$ = this.todosSource$.pipe(first());
 // Retrieve most recent todos if button has been clicked
 this.todosMostRecent$ = this.update$$.pipe(
   withLatestFrom(this.todosSource$),
-  map(([, todos]) => todos)
+  map((result): [MouseClickEvent, Todo[]] => /* ... map to todos ... */)
 )
 
 // show initially loaded todos & newest todos after button-click to user
