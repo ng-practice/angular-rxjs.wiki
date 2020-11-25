@@ -24,7 +24,7 @@
 
 ```ts
 // todo.service.ts > TodoService > query
-map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) // yields Todo for client
+map(todos => todos.map(todoFromApi => this.toolbelt.toTodo(todoFromApi)) // yields Todo for client
 ```
 
 ## 2. Optimize requests
