@@ -65,7 +65,7 @@ map(todos => todos.map(todoFromApi => this.toolbelt.deserialize(todoFromApi)) //
 
 ### Hint
 
-- possible operators: `retryWhen`, `timer`
+- possible operators: `retryWhen`, `delay`
 
 ```js
 // ...
