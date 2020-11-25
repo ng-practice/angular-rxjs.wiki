@@ -147,3 +147,9 @@ this.showReload$ = // merge show$ & hide$
 - Open settings dialogue
 - Click in the interval input field
 - Press Enter
+
+### Hint
+
+```js
+distinctUntilChanged((previous, current) => /* ... apply filter logic here ... */)
+```
