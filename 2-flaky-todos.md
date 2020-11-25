@@ -151,5 +151,6 @@ this.showReload$ = // merge show$ & hide$
 ### Hint
 
 ```js
+// todos-settings.service.ts
 distinctUntilChanged((previous, current) => /* ... apply filter logic here ... */)
 ```
