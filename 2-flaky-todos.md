@@ -64,11 +64,17 @@ _Share stream among multiple subscribers_
 ## 5. Retry fetching todos with delay
 
 - Open up `apps/client/src/app/todos/todo.service.ts`
-- In `loadFrequently()`, introduce a retry-mechanism that waits two seconds before the todos get loaded again
+- In `loadFrequently()`, introduce a retry-mechanism that waits two several seconds before the todos get loaded again
+- **Important**
 
 ### Hint
 
-- possible operators: `delay` ,`retryWhen`
+- possible operators: `retryWhen`, `timer`
+
+```js
+// ...
+retryWhen(() => timer(1000);
+```
 
 ## 6. Control display of new todos (Handle Back pressure)
 
