@@ -1,3 +1,14 @@
+- [Push numbers](#push-numbers)
+  * [Hints](#hints)
+- [Add a delay](#add-a-delay)
+  * [Hints](#hints-1)
+- [Unsubscribe](#unsubscribe)
+  * [Hints](#hints-2)
+- [Try `timer`](#try--timer-)
+  * [Hints](#hints-3)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Push numbers
 
 - Open `apps/playground/src/index.ts`
