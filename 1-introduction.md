@@ -19,7 +19,7 @@
 - Check the output
 - Try pushing a value after complete
 - Try throwing an error with the text `something went wrong`
-- run `npm run serve:pl` to start the app
+- run `npm run start:playground` to start the app
 
 ### Hints
 
