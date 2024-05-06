@@ -110,7 +110,7 @@ this.todos$ = merge(this.todosInitial$, this.todosMostRecent$)
 
 ### Hint
 
-- possible operators: `merge`, `mapTo`
+- possible operators: `merge`, `map`
 - When `update$$` emits, the button should be hidden
 - When `todoSource$` emits, the button should be displayed
 
